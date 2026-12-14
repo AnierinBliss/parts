@@ -10,8 +10,8 @@
 #include <vector>
 
 int main() {
-    const std::string ENABLED_PROP = "persist.vendor.offline_charging_joystick_rgb.enabled";
-    const std::string BRIGHTNESS_PROP = "persist.vendor.offline_charging_joystick_rgb.brightness";
+    const std::string ENABLED_PROP = "persist.sys.offline_charging_joystick_rgb.enabled";
+    const std::string BRIGHTNESS_PROP = "persist.sys.offline_charging_joystick_rgb.brightness";
     const std::string RED = "255 0 0";
     const std::string ORANGE = "255 25 0";
     const std::string YELLOW = "255 255 0";

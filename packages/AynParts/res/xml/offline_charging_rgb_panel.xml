@@ -13,7 +13,7 @@
         android:key="offline_charging_rgb_enable"
         android:defaultValue="true"
         android:title="@string/lights_offline_charging_rgb_enable_summary"
-        app:prop="persist.vendor.offline_charging_joystick_rgb.enabled" />
+        app:prop="persist.sys.offline_charging_joystick_rgb.enabled" />
 
     <!-- Settings category -->
     <com.android.settingslib.widget.UntitledPreferenceCategory
@@ -27,6 +27,6 @@
             android:defaultValue="127"
             android:min="1"
             android:max="255"
-            app:prop="persist.vendor.offline_charging_joystick_rgb.brightness" />
+            app:prop="persist.sys.offline_charging_joystick_rgb.brightness" />
     </com.android.settingslib.widget.UntitledPreferenceCategory>
 </PreferenceScreen>
