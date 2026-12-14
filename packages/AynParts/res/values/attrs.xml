@@ -8,4 +8,9 @@
     <declare-styleable name="NodeListPreference">
         <attr name="node" format="string" />
     </declare-styleable>
+
+    <!-- *PropPreference attributes -->
+    <declare-styleable name="PropPreference">
+        <attr name="prop" format="string" />
+    </declare-styleable>
 </resources>
